@@ -1,0 +1,9 @@
+patientId,fullName,bloodGroup,age,gender,dob,patientPhone,emergencyContact1Name,emergencyContact1Phone,hospitalRegistered,address,allergies,identityMarks,medicalHistory,chronicConditions
+PAT000001,Barath Kumar,A+,28,Male,1996-03-15,+919344848023,Barath,7397408436,Apollo Hospital Coimbatore,123 Main Street Coimbatore,,Small scar on left chin,No prior surgeries,
+PAT000002,Girii Shankar,B-,32,Male,1992-07-22,+917397397965,Girii,7397408436,KMCH Hospital Coimbatore,456 Gandhi Road Coimbatore,Penicillin,Mole on right cheek,Appendectomy 2018,Hypertension
+PAT000003,Ram Prasad,O+,25,Male,1999-11-08,+919019938209,Ram,7397408436,PSG Hospital Coimbatore,789 Lake View Coimbatore,,Birthmark on left forearm,No prior surgeries,
+PAT000004,Deepak Raj,AB-,30,Male,1994-05-30,+916369068523,Deepak,6369068523,Ganga Hospital Coimbatore,321 Temple Street Coimbatore,Aspirin,Tattoo on right wrist,Fractured right arm 2020,Diabetes Type 2
+PAT000005,Santhanu,O+,26,Male,1998-09-14,+918248626899,Santhanu,7397408436,Apollo Hospital Coimbatore,456 Park Street Coimbatore,,Dimple on left cheek,No prior surgeries,
+PAT000006,Deepak Kumar,B+,29,Male,1995-12-03,+918668084153,Deepak,7397408436,KMCH Hospital Coimbatore,789 Nagar Street Coimbatore,,Scar on right eyebrow,Tonsillectomy 2015,Asthma
+PAT000007,DEEPAK,O+,20,Male,2007-12-23,+917397397965,father,+916369068523,General Hospital,,penicillin,scars on right hand,,Diabetes
+PAT000008,GIRIASH,A+,18,Male,2007-10-29,+917397397965,father,+918925470906,General Hospital,N/A,hair fall,Scars on knee,None,Asthma

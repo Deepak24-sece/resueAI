@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\agent\app.py", line 188, in <module>
+    print(f"\n[*] AgentVerse Emergency Agent \u2192 http://localhost:{port}\n")
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>
